@@ -1,0 +1,354 @@
+{
+  "features": [
+    "cycle",
+    "setting_1",
+    "setting_2",
+    "setting_3",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21",
+    "sensor_2_mean_5",
+    "sensor_3_mean_5",
+    "sensor_4_mean_5",
+    "sensor_6_mean_5",
+    "sensor_7_mean_5",
+    "sensor_8_mean_5",
+    "sensor_9_mean_5",
+    "sensor_11_mean_5",
+    "sensor_12_mean_5",
+    "sensor_13_mean_5",
+    "sensor_14_mean_5",
+    "sensor_15_mean_5",
+    "sensor_17_mean_5",
+    "sensor_20_mean_5",
+    "sensor_21_mean_5",
+    "sensor_2_std_5",
+    "sensor_3_std_5",
+    "sensor_4_std_5",
+    "sensor_6_std_5",
+    "sensor_7_std_5",
+    "sensor_8_std_5",
+    "sensor_9_std_5",
+    "sensor_11_std_5",
+    "sensor_12_std_5",
+    "sensor_13_std_5",
+    "sensor_14_std_5",
+    "sensor_15_std_5",
+    "sensor_17_std_5",
+    "sensor_20_std_5",
+    "sensor_21_std_5",
+    "sensor_2_slope_5",
+    "sensor_3_slope_5",
+    "sensor_4_slope_5",
+    "sensor_6_slope_5",
+    "sensor_7_slope_5",
+    "sensor_8_slope_5",
+    "sensor_9_slope_5",
+    "sensor_11_slope_5",
+    "sensor_12_slope_5",
+    "sensor_13_slope_5",
+    "sensor_14_slope_5",
+    "sensor_15_slope_5",
+    "sensor_17_slope_5",
+    "sensor_20_slope_5",
+    "sensor_21_slope_5",
+    "sensor_2_mean_10",
+    "sensor_3_mean_10",
+    "sensor_4_mean_10",
+    "sensor_6_mean_10",
+    "sensor_7_mean_10",
+    "sensor_8_mean_10",
+    "sensor_9_mean_10",
+    "sensor_11_mean_10",
+    "sensor_12_mean_10",
+    "sensor_13_mean_10",
+    "sensor_14_mean_10",
+    "sensor_15_mean_10",
+    "sensor_17_mean_10",
+    "sensor_20_mean_10",
+    "sensor_21_mean_10",
+    "sensor_2_std_10",
+    "sensor_3_std_10",
+    "sensor_4_std_10",
+    "sensor_6_std_10",
+    "sensor_7_std_10",
+    "sensor_8_std_10",
+    "sensor_9_std_10",
+    "sensor_11_std_10",
+    "sensor_12_std_10",
+    "sensor_13_std_10",
+    "sensor_14_std_10",
+    "sensor_15_std_10",
+    "sensor_17_std_10",
+    "sensor_20_std_10",
+    "sensor_21_std_10",
+    "sensor_2_slope_10",
+    "sensor_3_slope_10",
+    "sensor_4_slope_10",
+    "sensor_6_slope_10",
+    "sensor_7_slope_10",
+    "sensor_8_slope_10",
+    "sensor_9_slope_10",
+    "sensor_11_slope_10",
+    "sensor_12_slope_10",
+    "sensor_13_slope_10",
+    "sensor_14_slope_10",
+    "sensor_15_slope_10",
+    "sensor_17_slope_10",
+    "sensor_20_slope_10",
+    "sensor_21_slope_10",
+    "sensor_2_mean_30",
+    "sensor_3_mean_30",
+    "sensor_4_mean_30",
+    "sensor_6_mean_30",
+    "sensor_7_mean_30",
+    "sensor_8_mean_30",
+    "sensor_9_mean_30",
+    "sensor_11_mean_30",
+    "sensor_12_mean_30",
+    "sensor_13_mean_30",
+    "sensor_14_mean_30",
+    "sensor_15_mean_30",
+    "sensor_17_mean_30",
+    "sensor_20_mean_30",
+    "sensor_21_mean_30",
+    "sensor_2_std_30",
+    "sensor_3_std_30",
+    "sensor_4_std_30",
+    "sensor_6_std_30",
+    "sensor_7_std_30",
+    "sensor_8_std_30",
+    "sensor_9_std_30",
+    "sensor_11_std_30",
+    "sensor_12_std_30",
+    "sensor_13_std_30",
+    "sensor_14_std_30",
+    "sensor_15_std_30",
+    "sensor_17_std_30",
+    "sensor_20_std_30",
+    "sensor_21_std_30",
+    "sensor_2_slope_30",
+    "sensor_3_slope_30",
+    "sensor_4_slope_30",
+    "sensor_6_slope_30",
+    "sensor_7_slope_30",
+    "sensor_8_slope_30",
+    "sensor_9_slope_30",
+    "sensor_11_slope_30",
+    "sensor_12_slope_30",
+    "sensor_13_slope_30",
+    "sensor_14_slope_30",
+    "sensor_15_slope_30",
+    "sensor_17_slope_30",
+    "sensor_20_slope_30",
+    "sensor_21_slope_30"
+  ],
+  "sensors": [
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "windows": [
+    5,
+    10,
+    30
+  ],
+  "rul_cap": 125,
+  "failure_horizon": 30,
+  "risk_orange": 60,
+  "alert_threshold": 0.15331430733203888,
+  "best_regressor": "xgboost",
+  "best_classifier": "xgboost",
+  "cv": {
+    "rul": {
+      "baseline_mean": {
+        "cv_rmse": 41.67269889196743,
+        "cv_mae": 36.965236075009685,
+        "cv_nasa": 6355146.6883980725
+      },
+      "random_forest": {
+        "cv_rmse": 13.064306868754823,
+        "cv_mae": 8.787451686847653,
+        "cv_nasa": 63831.779232313056
+      },
+      "xgboost": {
+        "cv_rmse": 11.952954701719746,
+        "cv_mae": 8.292987823486328,
+        "cv_nasa": 51293.40097686143
+      }
+    },
+    "failure": {
+      "baseline_prior": {
+        "cv_pr_auc": 0.15015298458559695,
+        "cv_recall": 0.0,
+        "cv_precision": 0.0,
+        "cv_f1": 0.0
+      },
+      "random_forest": {
+        "cv_pr_auc": 0.9800496899026002,
+        "cv_recall": 0.9722580645161291,
+        "cv_precision": 0.8616352201257862,
+        "cv_f1": 0.9136101849045165
+      },
+      "xgboost": {
+        "cv_pr_auc": 0.9855277553454279,
+        "cv_recall": 0.98,
+        "cv_precision": 0.8667617689015692,
+        "cv_f1": 0.9199091597274792
+      }
+    }
+  },
+  "test": {
+    "rul_rmse": 11.761530057018856,
+    "rul_mae": 8.460197448730469,
+    "rul_nasa": 206.7619920014993,
+    "failure_pr_auc": 0.9902130581174061,
+    "failure_recall": 1.0,
+    "failure_precision": 0.8928571428571429,
+    "failure_f1": 0.9433962264150944
+  },
+  "threshold_rule": "F2 maximis\u00e9 sous contrainte de rappel \u2265 0.80 (pr\u00e9dictions hors-pli, validation crois\u00e9e par moteur)",
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "precision": 0.8243,
+      "recall": 0.9868
+    },
+    {
+      "threshold": 0.1,
+      "precision": 0.8513,
+      "recall": 0.9826
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.8655,
+      "recall": 0.98
+    },
+    {
+      "threshold": 0.2,
+      "precision": 0.8753,
+      "recall": 0.9732
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.8825,
+      "recall": 0.9687
+    },
+    {
+      "threshold": 0.3,
+      "precision": 0.8894,
+      "recall": 0.9652
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.897,
+      "recall": 0.9639
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.9029,
+      "recall": 0.9603
+    },
+    {
+      "threshold": 0.45,
+      "precision": 0.909,
+      "recall": 0.9571
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.9137,
+      "recall": 0.9526
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.9174,
+      "recall": 0.949
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.9225,
+      "recall": 0.9442
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.9277,
+      "recall": 0.9397
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9327,
+      "recall": 0.9342
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.9368,
+      "recall": 0.9277
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.9395,
+      "recall": 0.9219
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.9458,
+      "recall": 0.9116
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.9566,
+      "recall": 0.8961
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.967,
+      "recall": 0.869
+    }
+  ],
+  "confusion": {
+    "cv": [
+      [
+        17064,
+        467
+      ],
+      [
+        62,
+        3038
+      ]
+    ],
+    "test": [
+      [
+        72,
+        3
+      ],
+      [
+        0,
+        25
+      ]
+    ]
+  }
+}

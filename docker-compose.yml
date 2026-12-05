@@ -1,0 +1,71 @@
+# One command:  docker compose up --build
+# First run: builds the image, downloads the data, trains the models (several minutes).
+# Next runs: starts in seconds (data/ and models/ are kept on your disk).
+#   API        http://localhost:8000/docs      Dashboard  http://localhost:8501      MLflow  http://localhost:5000
+# Optional .env: GEMINI_API_KEY=..., and API_PORT / APP_PORT / MLFLOW_PORT if a port is already taken.
+x-common: &common
+  build: .
+  image: turbowatch:latest
+  env_file:
+    - path: .env
+      required: false
+
+services:
+  init:
+    <<: *common
+    command: ["python", "-m", "scripts.bootstrap"]
+    environment:
+      PMX_QUICK: ${PMX_QUICK:-0}
+      FORCE_RETRAIN: ${FORCE_RETRAIN:-0}
+      MLFLOW_TRACKING_URI: sqlite:////app/mlflow-data/mlflow.db
+      MLFLOW_ARTIFACT_ROOT: /app/mlflow-data/artifacts
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./docs:/app/docs
+      - mlflow-data:/app/mlflow-data
+    restart: "no"
+
+  api:
+    <<: *common
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    ports: ["${API_PORT:-8000}:8000"]
+    volumes:
+      - ./models:/app/models:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+  app:
+    <<: *common
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0",
+              "--server.headless=true", "--browser.gatherUsageStats=false"]
+    environment:
+      API_URL: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    ports: ["${APP_PORT:-8501}:8501"]
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models:ro
+      - ./docs:/app/docs:ro
+
+  mlflow:
+    <<: *common
+    command: ["mlflow", "server", "--backend-store-uri", "sqlite:////app/mlflow-data/mlflow.db",
+              "--default-artifact-root", "/app/mlflow-data/artifacts", "--host", "0.0.0.0", "--port", "5000"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    ports: ["${MLFLOW_PORT:-5000}:5000"]
+    volumes:
+      - mlflow-data:/app/mlflow-data
+
+volumes:
+  mlflow-data:
