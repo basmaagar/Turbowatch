@@ -1,6 +1,6 @@
 # Predictive Maintenance – C-MAPSS (FD001)
 
-EMSI Casablanca – 5IIR – Projet 5. Team: Basma Garnoui, Salma Ammar, Fakhereddine Jadib.
+EMSI Casablanca – 5IIR – Projet 5. Team: Basma Garnaoui, Salma Ammar, Fakhreddine Jadib.
 **Decision-support tool: the final decision belongs to the maintenance technician.**
 
 Two tasks on NASA C-MAPSS turbofan data: **RUL regression** (remaining useful life, capped at 125 cycles)
